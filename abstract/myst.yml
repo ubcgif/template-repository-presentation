@@ -41,13 +41,12 @@ project:
   #   - Numerical modelling
   #   - Electrical properties
   #   - Magnetic properties
+  # PDFs to download from the article page (paths relative to this folder)
+  # downloads:
+  #   - title: abstract
+  #     url: ABSTRACT-NAME.pdf
+  #   - title: slides
+  #     url: presentation/SLIDES-NAME.pdf
 site:
   template: article-theme
-  actions:
-    # - title: pdf
-    #   url: ARTICLE-NAME.pdf
-    #   static: true
-    # - title: slides
-    #   url: presentation/SLIDES-NAME.pdf
-    #   static: true
   # domains: []
